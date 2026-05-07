@@ -19,6 +19,7 @@
     * [Case naming guidelines](judgments/judgments-guide/citation/case-naming-guidelines.md)
     * [Court Designators for courts in the GhaLII network](judgments/judgments-guide/citation/court-designators-for-courts-in-the-ghalii-network.md)
   * [Paragraph numbering](judgments/judgments-guide/paragraph-numbering.md)
+* [Managing flynotes](judgments/managing-flynotes.md)
 
 ## User management
 
